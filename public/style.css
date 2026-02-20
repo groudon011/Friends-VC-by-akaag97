@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+#joinScreen {
+    margin-top: 150px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    width: 200px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#mute { background: orange; }
+#deafen { background: red; }
+
+#users {
+    margin-top: 20px;
+}
+
+.user {
+    padding: 8px;
+    margin: 5px auto;
+    width: 200px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.1);
+    transition: 0.2s;
+}
+
+.speaking {
+    background: #00ff88;
+    color: black;
+    box-shadow: 0 0 15px #00ff88;
+}
