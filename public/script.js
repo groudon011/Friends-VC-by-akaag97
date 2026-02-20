@@ -19,7 +19,14 @@ joinBtn.onclick = async () => {
     joinScreen.style.display = "none";
     vcScreen.style.display = "block";
 
-    localStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    localStream = await navigator.mediaDevices.getUserMedia({
+    audio: {
+        echoCancellation: true,
+        noiseSuppression: true,
+        autoGainControl: true
+    }
+});
+
 
     addUser(socket.id, username);
 
@@ -109,4 +116,5 @@ document.getElementById('deafen').onclick = () => {
     document.querySelectorAll("audio").forEach(a => {
         a.muted = deafened;
     });
+
 };
