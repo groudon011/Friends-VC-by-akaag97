@@ -46,4 +46,10 @@ button {
     background: #00ff88;
     color: black;
     box-shadow: 0 0 15px #00ff88;
+
+}
+
+img.logo {
+    width: 150px;
+    margin-top: 20px;
 }
